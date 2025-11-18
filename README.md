@@ -67,6 +67,7 @@ The objective is simple: demonstrate hands-on competency in executing production
 
 This repository demonstrates readiness for real-world data engineering and analytics tasks — from ingestion to insight. It showcases structured thinking, clean code discipline, and hands-on execution.
 
----
 
-If you want, I can refine this into a polished, recruiter-ready version tailored to your repo’s exact folder names and files.
+
+
+-If you want, I can refine this into a polished, recruiter-ready version tailored to your repo’s exact folder names and files.
