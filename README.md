@@ -1,5 +1,5 @@
 ## **Overview**
-This repository consolidates core data-science workflows completed using Python and Jupyter Notebook. It reflects end-to-end capabilities across data acquisition, exploration, cleaning, SQL operations, and analytical preparation.
+This repository consolidates core data-science workflows completed using Python and Jupyter Notebook. It reflects end-to-end capabilities across data acquisition, exploration, cleaning, SQL operations, and analytical preparation. By the IBM Data Science Professional Certificate course
 
 The objective is simple: demonstrate hands-on competency in executing production-ready data pipelines.
 
